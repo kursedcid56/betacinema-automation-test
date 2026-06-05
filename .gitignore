@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+.pytest_cache/
+ChromeProfile/
+PlaywrightProfile/
+allure-results/
+allure-2.27.0/
+allure-report/
+report.html
+*.log
+.DS_Store
